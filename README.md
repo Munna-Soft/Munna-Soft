@@ -33,18 +33,18 @@
 
 <!-- AUTO-WEATHER-DATA -->
 
-<img src="//cdn.weatherapi.com/weather/64x64/day/149.png" width="60"><br>
-**🌤️ Dhaka Weather Update**  — _2026-12-30 10:50_  
+<img src="//cdn.weatherapi.com/weather/64x64/night/149.png" width="60"><br>
+**🌤️ Dhaka Weather Update**  — _2026-12-30 19:37_  
 
-**🌡️ Temp:** 23.6°C  |  **🤗 Feels:** 24.4°C  
-**💧 Humidity:** 63%  |  **💨 Wind:** 6.8 kph  
+**🌡️ Temp:** 22.0°C  |  **🤗 Feels:** 22.4°C  
+**💧 Humidity:** 68%  |  **💨 Wind:** 7.6 kph  
 **🛰️ Condition:** Smoky haze
 
 **🌅 Sunrise:** 06:40 AM  •  **🌇 Sunset:** 05:21 PM  
 **🌙 Moon Phase:** Last Quarter
 
 **🕒 Next 6 Hours**  
-10:00 → 23.6°C 🌫️  Smoky haze<br>11:00 → 25.2°C 🌫️  Smoky haze<br>12:00 → 26.6°C ⛅  Partly Cloudy<br>13:00 → 27.0°C ⛅  Partly Cloudy<br>14:00 → 27.2°C ⛅  Partly Cloudy<br>15:00 → 27.3°C 🌫️  Smoky haze
+19:00 → 22.0°C 🌫️  Smoky haze<br>20:00 → 21.3°C 🌫️  Smoky haze<br>21:00 → 20.7°C 🌫️  Smoky haze<br>22:00 → 20.3°C 🌫️  Smoky haze<br>23:00 → 19.9°C 🌫️  Smoky haze
 
 ---
 *Last updated automatically every 6 hours.*
